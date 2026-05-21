@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "im-select",
+    "im-select-mspy",
+]
+resolver = "2"
+
