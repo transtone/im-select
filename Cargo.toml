@@ -1,7 +1,6 @@
 [workspace]
 members = [
-    "im-select",
-    "im-select-mspy",
+    "win",
+    "win-mspy",
 ]
 resolver = "2"
-
